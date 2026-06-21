@@ -19,7 +19,7 @@ A simple "contact card" UI showing a profile photo, name, title, bio link, conta
 
 ```bash
 git clone https://github.com/erfanmostafiz/personal-card.git
-cd YOUR_REPO
+cd personal-card
 npm install
 npm run dev
 ```
