@@ -1,17 +1,31 @@
-# React + Vite
+# Profile Card
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive profile card built with React, recreated pixel-for-pixel from a Figma design.
 
-Currently, two official plugins are available:
+**Live demo:** https://personal-card-by-erfan.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About
 
-## React Compiler
+A simple "contact card" UI showing a profile photo, name, title, bio link, contact buttons, an about/interests section, and social links. Built as a React fundamentals project, focused on component structure and matching a design spec exactly using plain CSS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Built with
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- Plain CSS (no framework)
+- [Lucide](https://lucide.dev/) and [react-icons](https://react-icons.github.io/react-icons/) for icons
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# personal-card
+## Running it locally
+
+```bash
+git clone https://github.com/erfanmostafiz/personal-card.git
+cd YOUR_REPO
+npm install
+npm run dev
+```
+
+The app will be running at `http://localhost:5173`.
+
+## Credit
+
+Design based on a Figma profile card reference, recreated here as a React component for practice.
